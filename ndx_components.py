@@ -1,5 +1,5 @@
 # Nasdaq-100 Constituents (Auto-Updated)
-# Updated: 2026-12-13 08:56:26
+# Updated: 2026-12-14 09:16:52
 # Source: Nasdaq API + Schwab Official Top 20 + Estimates
 #
 STOCKS = [
@@ -108,5 +108,5 @@ STOCKS = [
 
 SECTORS = sorted(set(s[2] for s in STOCKS))
 
-LAST_UPDATE = "2026-12-13 08:56:26"
+LAST_UPDATE = "2026-12-14 09:16:52"
 DATA_SOURCE = "Nasdaq + Schwab"
