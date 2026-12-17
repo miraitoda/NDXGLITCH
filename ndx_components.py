@@ -1,28 +1,28 @@
 # Nasdaq-100 Constituents (Auto-Updated)
-# Updated: 2026-12-16 09:23:23
+# Updated: 2026-12-17 01:39:52
 # Source: Nasdaq API + Schwab Official Top 20 + Estimates
 #
 STOCKS = [
-    ("AAPL", "Apple Inc.", "Technology", 8.67),
-    ("MSFT", "Microsoft Corporation", "Technology", 5.72),
-    ("NVDA", "NVIDIA Corporation", "Technology", 5.38),
-    ("AMZN", "Amazon.com, Inc.", "Consumer Discretionary", 4.76),
-    ("MU", "Micron Technology, Inc.", "Technology", 4.13),
-    ("META", "Meta Platforms, Inc. Class A", "Communication Services", 3.58),
-    ("AMD", "Advanced Micro Devices, Inc.", "Technology", 3.32),
-    ("TSLA", "Tesla, Inc.", "Consumer Discretionary", 3.21),
-    ("SPCX", "Space Exploration Technologies Corp. Class A", "Industrials", 3.00),
-    ("WMT", "Walmart Inc.", "Consumer Staples", 2.92),
-    ("AVGO", "Broadcom Inc.", "Technology", 2.92),
+    ("AAPL", "Apple Inc.", "Technology", 8.59),
+    ("MSFT", "Microsoft Corporation", "Technology", 5.61),
+    ("NVDA", "NVIDIA Corporation", "Technology", 5.14),
+    ("AMZN", "Amazon.com, Inc.", "Consumer Discretionary", 4.84),
+    ("MU", "Micron Technology, Inc.", "Technology", 4.15),
+    ("META", "Meta Platforms, Inc. Class A", "Communication Services", 3.50),
+    ("TSLA", "Tesla, Inc.", "Consumer Discretionary", 3.44),
+    ("AMD", "Advanced Micro Devices, Inc.", "Technology", 3.35),
+    ("SPCX", "Space Exploration Technologies Corp. Class A", "Industrials", 3.16),
+    ("AVGO", "Broadcom Inc.", "Technology", 2.98),
+    ("WMT", "Walmart Inc.", "Consumer Staples", 2.89),
     ("GOOGL", "Alphabet Inc. Class A", "Communication Services", 2.76),
     ("GOOG", "Alphabet Inc. Class C", "Communication Services", 2.56),
-    ("COST", "Costco Wholesale Corporation", "Consumer Staples", 2.25),
-    ("CSCO", "Cisco Systems, Inc. Common Stock (DE)", "Technology", 2.24),
-    ("PLTR", "Palantir Technologies Inc. Class A", "Technology", 2.00),
-    ("PANW", "Palo Alto Networks, Inc.", "Technology", 1.73),
-    ("INTC", "Intel Corporation", "Technology", 1.39),
-    ("NFLX", "Netflix, Inc.", "Communication Services", 1.25),
-    ("AMGN", "Amgen Inc.", "Health Care", 1.23),
+    ("CSCO", "Cisco Systems, Inc. Common Stock (DE)", "Technology", 2.31),
+    ("COST", "Costco Wholesale Corporation", "Consumer Staples", 2.22),
+    ("PLTR", "Palantir Technologies Inc. Class A", "Technology", 2.02),
+    ("PANW", "Palo Alto Networks, Inc.", "Technology", 1.77),
+    ("INTC", "Intel Corporation", "Technology", 1.33),
+    ("AMGN", "Amgen Inc.", "Health Care", 1.24),
+    ("NFLX", "Netflix, Inc.", "Communication Services", 1.21),
     ("SHOP", "Shopify Inc. Class A Subordinate Voting Shares", "Consumer Discretionary", 1.16),
     ("QCOM", "QUALCOMM Incorporated", "Technology", 1.06),
     ("TXN", "Texas Instruments Incorporated", "Technology", 0.96),
@@ -61,11 +61,11 @@ STOCKS = [
     ("SNPS", "Synopsys, Inc.", "Technology", 0.46),
     ("CTAS", "Cintas Corporation", "Industrials", 0.45),
     ("ROST", "Ross Stores, Inc.", "Consumer Discretionary", 0.44),
-    ("BKNG", "Booking Holdings Inc.", "Consumer Discretionary", 0.43),
-    ("NBIS", "Nebius Group N.V. Class A Ordinary Shares", "Communication Services", 0.43),
-    ("HON", "Honeywell International Inc.", "Industrials", 0.42),
-    ("ORLY", "O'Reilly Automotive, Inc.", "Consumer Discretionary", 0.41),
-    ("ISRG", "Intuitive Surgical, Inc.", "Health Care", 0.41),
+    ("BKNG", "Booking Holdings Inc.", "Consumer Discretionary", 0.42),
+    ("NBIS", "Nebius Group N.V. Class A Ordinary Shares", "Communication Services", 0.42),
+    ("HON", "Honeywell International Inc.", "Industrials", 0.41),
+    ("ORLY", "O'Reilly Automotive, Inc.", "Consumer Discretionary", 0.40),
+    ("ISRG", "Intuitive Surgical, Inc.", "Health Care", 0.40),
     ("VRTX", "Vertex Pharmaceuticals Incorporated", "Health Care", 0.38),
     ("MPWR", "Monolithic Power Systems, Inc.", "Technology", 0.38),
     ("PCAR", "PACCAR Inc.", "Industrials", 0.37),
@@ -108,5 +108,5 @@ STOCKS = [
 
 SECTORS = sorted(set(s[2] for s in STOCKS))
 
-LAST_UPDATE = "2026-12-16 09:23:23"
+LAST_UPDATE = "2026-12-17 01:39:52"
 DATA_SOURCE = "Nasdaq + Schwab"
